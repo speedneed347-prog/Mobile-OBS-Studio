@@ -90,6 +90,8 @@ jobs:
 
       - name: Build debug APK
         id: build_apk
+        env:
+          JAVA_TOOL_OPTIONS: -Djava.awt.headless=true
         shell: bash
         run: gradle :app:assembleDebug --stacktrace --no-daemon
 
