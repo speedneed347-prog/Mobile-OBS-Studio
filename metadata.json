@@ -1,0 +1,6 @@
+{
+  "name": "Mobile OBS Studio",
+  "description": "Native Android live streaming studio for looping local videos and playlists with real-time OpenGL logo/watermark compositing, hardware MediaCodec encoding, local MP4 recording, and direct RTMP/RTMPS broadcast to Facebook Live, YouTube Live, and Custom RTMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Mobile OBS Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_media">Media</string>
+    <string name="nav_overlay">Overlay</string>
+    <string name="nav_audio_rec">Audio &amp; Rec</string>
+    <string name="nav_config">Config</string>
+
+    <!-- Broadcast states -->
+    <string name="status_idle">STANDBY</string>
+    <string name="status_connecting">CONNECTING</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_reconnecting">RECONNECTING</string>
+    <string name="status_error">ERROR</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_stream_name">Live Streaming &amp; Recording</string>
+    <string name="notif_channel_stream_desc">Active broadcast and local recording status controls</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+
+    <!-- Actions -->
+    <string name="action_start_stream">Go Live</string>
+    <string name="action_stop_stream">Stop Stream</string>
+    <string name="action_start_record">Record</string>
+    <string name="action_stop_record">Stop Rec</string>
+    <string name="action_import_video">Import Video</string>
+    <string name="action_import_logo">Import Logo</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Accessibility -->
+    <string name="cd_live_preview">Live composited video stream preview</string>
+    <string name="cd_toggle_stream_key">Toggle stream key visibility</string>
+    <string name="cd_play_pause">Play or pause video playback</string>
+    <string name="cd_skip_next">Skip to next video in playlist</string>
+    <string name="cd_skip_previous">Skip to previous video in playlist</string>
+    <string name="cd_stop_playback">Stop video playback</string>
+    <string name="cd_toggle_loop">Toggle infinite loop playback</string>
+    <string name="cd_mute_video">Mute or unmute video audio</string>
+    <string name="cd_mute_mic">Mute or unmute microphone</string>
+    <string name="cd_logo_preview">Brand logo overlay preview</string>
+</resources>
